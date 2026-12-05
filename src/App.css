@@ -1,0 +1,41 @@
+#root { min-height: 100vh; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: #f5f7fb; color: #172033; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .65; }
+.app-shell { min-height: 100vh; display: flex; }
+.app-sidebar { width: 255px; background: #102c25; color: white; padding: 24px 16px; display: flex; flex-direction: column; flex-shrink: 0; }
+.app-brand, .app-user { display: flex; align-items: center; gap: 12px; }
+.app-brand { padding: 0 8px 28px; }
+.app-brand > span { width: 42px; height: 42px; border-radius: 12px; background: #45b887; color: #102c25; display: grid; place-items: center; font-weight: 800; font-size: 22px; }
+.app-brand strong, .app-user strong { display: block; }
+.app-brand small, .app-user small { display: block; color: #b8d0c7; margin-top: 4px; font-size: 12px; }
+.app-user { padding: 18px 8px; border-top: 1px solid #365148; border-bottom: 1px solid #365148; margin-bottom: 18px; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: #d9f5e9; color: #15543d; display: grid; place-items: center; font-weight: 700; }
+.app-nav { display: grid; gap: 6px; }
+.app-nav button, .logout-button { text-align: left; border: 0; color: #d6e7e0; background: transparent; border-radius: 8px; padding: 12px; }
+.app-nav button:hover, .app-nav button.selected { background: #275447; color: white; }
+.logout-button { margin-top: auto; border: 1px solid #547267; text-align: center; }
+.app-main { min-width: 0; flex: 1; }
+.app-topbar { min-height: 66px; background: white; border-bottom: 1px solid #e4e9ee; padding: 18px 28px; display: flex; justify-content: space-between; gap: 12px; color: #4c5969; font-size: 14px; }
+.app-page { padding: 28px; max-width: 1200px; margin: 0 auto; }
+.page-content h1 { margin: 0 0 8px; font-size: 27px; }
+.page-content > p { color: #657184; margin: 0 0 24px; }
+.content-panel { background: white; border: 1px solid #e4e9ee; border-radius: 12px; padding: 22px; margin: 22px 0; }
+.content-panel h2 { font-size: 18px; margin: 0 0 16px; }
+.empty-state { background: #f7f9fb; color: #697586; padding: 18px; border-radius: 8px; margin: 0; line-height: 1.5; }
+.stat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.stat-card { padding: 20px; border-radius: 12px; background: white; border: 1px solid #e4e9ee; }
+.stat-card span { display: block; color: #687588; font-size: 14px; }
+.stat-card strong { display: block; font-size: 30px; margin-top: 10px; }
+.course-list { display: grid; gap: 10px; }
+.course-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px; border: 1px solid #e5eaf0; border-radius: 9px; }
+.course-row p { margin: 5px 0; color: #687588; font-size: 14px; }
+.course-row small { color: #687588; }
+.course-row button { border: 0; border-radius: 7px; background: #167b56; color: white; padding: 10px 16px; }
+.course-row button:disabled { background: #dce7e2; color: #325b4b; }
+.notice { padding: 12px 14px; border-radius: 8px; margin: 14px 0; }
+.notice.success { background: #e7f7ee; color: #17643e; }
+.notice.error { background: #fff0f0; color: #a12c2c; }
+@media (max-width: 800px) { .app-shell { display: block; } .app-sidebar { width: 100%; padding: 14px; } .app-brand { padding-bottom: 12px; } .app-user { margin-bottom: 10px; } .app-nav { display: flex; overflow-x: auto; } .app-nav button { white-space: nowrap; } .logout-button { margin-top: 12px; } .app-page { padding: 16px; } .app-topbar { padding: 14px 16px; } .stat-grid { grid-template-columns: 1fr; } }

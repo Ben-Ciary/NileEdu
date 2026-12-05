@@ -1,0 +1,29 @@
+.feature-page { color: #26382c; }
+.feature-page > h1 { color: #155d3b; margin: 0 0 8px; }
+.feature-page > p { color: #68776c; line-height: 1.6; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap: 18px; margin: 22px 0; }
+.feature-list { display: grid; gap: 15px; margin-top: 20px; }
+.feature-card { background: #fff; border: 1px solid #e0e9e2; border-radius: 12px; padding: 22px; box-shadow: 0 4px 14px #19462a08; }
+.feature-card h2 { color: #26382c; font-size: 18px; margin: 14px 0 8px; }
+.feature-card p { color: #68776c; line-height: 1.6; }
+.feature-tag { display: inline-block; padding: 6px 10px; border-radius: 6px; background: #e8f5ec; color: #17623b; font-size: 12px; font-weight: bold; }
+.feature-tabs { display: flex; gap: 12px; margin: 24px 0 18px; border-bottom: 1px solid #dce6de; }
+.feature-tabs button { background: transparent; color: #526357; border: 0; border-bottom: 3px solid transparent; border-radius: 0; }
+.feature-tabs button.selected { color: #155d3b; border-bottom-color: #21804d; }
+.feature-page button { border: 0; border-radius: 7px; padding: 11px 15px; background: #17623b; color: white; cursor: pointer; font: inherit; font-weight: 600; margin: 5px 5px 0 0; }
+.feature-page button:hover { background: #104a2c; }
+.feature-page .secondary-button { background: #edf1ee; color: #34473a; }
+.feature-search, .settings-form input:not([type=checkbox]), .settings-form select, .feature-modal textarea { width: 100%; max-width: 540px; padding: 12px; margin: 8px 0 16px; border: 1px solid #d7e1d9; border-radius: 8px; background: white; font: inherit; }
+.feature-page progress { width: 100%; height: 10px; accent-color: #21804d; }
+.task-card { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.feature-message { padding: 12px; background: #e8f5ec; color: #17623b !important; border-radius: 8px; }
+.feature-overlay { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 20px; background: #10231799; }
+.feature-modal { width: 100%; max-width: 500px; padding: 25px; background: white; border-radius: 14px; }
+.feature-modal h2 { color: #155d3b; }
+.feature-modal label, .settings-form label { display: block; font-weight: 600; margin-top: 12px; }
+.feature-modal textarea { display: block; max-width: none; }
+.feature-note { font-size: 12px; color: #68776c; }
+.grade-mark { font-size: 28px; font-weight: bold; color: #17623b !important; }
+.settings-form { max-width: 650px; margin: 24px 0; }
+.settings-form .settings-check { display: flex; align-items: center; gap: 10px; margin: 12px 0 20px; }
+@media (max-width: 600px) { .task-card { align-items: flex-start; flex-direction: column; } }
